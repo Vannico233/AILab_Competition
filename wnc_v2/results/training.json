@@ -1,0 +1,58 @@
+{
+  "dataset": {
+    "hash": "a083e2f5b1f1ca6284307929600d0dc4660c1bcf7cf912afee0d64d09a40802c",
+    "episodes": {
+      "open": 100,
+      "pick": 100,
+      "close": 100,
+      "place": 100
+    },
+    "steps": 3896
+  },
+  "epochs": 3,
+  "global_batch": 16,
+  "learning_rate": 5e-05,
+  "optimizer_updates": 732,
+  "base_model": {
+    "_name_or_path": null,
+    "architectures": [
+      "Qwen3_5ForConditionalGeneration"
+    ],
+    "model_type": "qwen3_5",
+    "transformers_version": "4.57.0.dev0",
+    "hidden_size": 2560,
+    "num_hidden_layers": 32
+  },
+  "runs": {
+    "c1_scale100_h100_8_e3": {
+      "adapter_model.safetensors": {
+        "bytes": 84972248,
+        "sha256": "acd2757105118d8132681dd6dc7f4294fb5ce7a35d971075496471db3d7055c9"
+      },
+      "adapter_config.json": {
+        "bytes": 1114,
+        "sha256": "50a84fe02b6092eaa99278c3c454f7540378cc773b0118a73bd59f2a63ad1beb"
+      },
+      "trainer": {
+        "epoch": 3.0,
+        "global_step": 732,
+        "max_steps": 732
+      },
+      "plan": [
+        "DATA_CHECK {'train': 3896, 'validation': 0}",
+        "TRAIN_PLAN epochs=3 learning_rate=5e-5 global_batch=16",
+        "{'train_runtime': '3165', 'train_samples_per_second': '3.693', 'train_steps_per_second': '0.231', 'train_loss': '0.6811', 'epoch': '3'}"
+      ]
+    },
+    "c1_scale100_ascend_16_e3": {
+      "adapter_model.safetensors": {
+        "bytes": 84972248,
+        "sha256": "7ee35d730e0fd8fbc7b7a5361f112919b80ce9c0c09d4eac1231b57060353fed"
+      },
+      "adapter_config.json": {
+        "bytes": 1118,
+        "sha256": "77fb6be4a69140b9665c174d9442806a1a200319eae68d6f9a18ce482fbbbcb0"
+      }
+    }
+  }
+}

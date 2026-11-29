@@ -1,0 +1,77 @@
+#usda 1.0
+(
+    subLayers = [@./c1_visual_assets.usda@]
+)
+
+over "World"
+{
+    def Scope "C1FixtureLooks"
+    {
+        def Material "ShelfIvory"
+        {
+            token outputs:surface.connect = </World/C1FixtureLooks/ShelfIvory/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.78, 0.81, 0.82)
+                float inputs:roughness = 0.38
+                float inputs:opacity = 1
+                token outputs:surface
+            }
+        }
+    }
+
+    over "Fridge"
+    {
+        over "Shelf" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsRigidBodyAPI", "PhysxCollisionAPI", "PhysxContactReportAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/C1FixtureLooks/ShelfIvory>
+            bool physics:collisionEnabled = true
+            bool physics:kinematicEnabled = true
+            bool physics:rigidBodyEnabled = true
+            float physxCollision:contactOffset = 0.002
+            float physxCollision:restOffset = 0
+            float physxContactReport:threshold = 0
+        }
+    }
+
+    over "SampleBox"
+    {
+        over "Looks"
+        {
+            # Keep each existing material binding; author opaque white polypropylene.
+            over "WellInsert"
+            {
+                over "Plastic"
+                {
+                    color3f inputs:diffuseColor = (0.79, 0.82, 0.82)
+                    float inputs:opacity = 1
+                    float inputs:roughness = 0.30
+                }
+            }
+
+            over "ClearSkirt"
+            {
+                over "Plastic"
+                {
+                    color3f inputs:diffuseColor = (0.79, 0.82, 0.82)
+                    float inputs:opacity = 1
+                    float inputs:roughness = 0.30
+                }
+            }
+
+            over "MouldedEdges"
+            {
+                over "Plastic"
+                {
+                    color3f inputs:diffuseColor = (0.79, 0.82, 0.82)
+                    float inputs:opacity = 1
+                    float inputs:roughness = 0.30
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,64 @@
+{
+  "experiment": "scale100_e3_eval80",
+  "test_manifest_sha256": "d18597dc3dce1b88bd5719e1705021993cb50cf70a34ab225d28b9227e987ccc",
+  "expected_resets_per_model": 80,
+  "results": {
+    "ascend": {
+      "completed": 80,
+      "passed": 7,
+      "tasks": {
+        "close": {
+          "completed": 20,
+          "passed": 1
+        },
+        "open": {
+          "completed": 20,
+          "passed": 1
+        },
+        "pick": {
+          "completed": 20,
+          "passed": 5
+        },
+        "place": {
+          "completed": 20,
+          "passed": 0
+        }
+      },
+      "reasons": {
+        "premature_done": 23,
+        "success": 7,
+        "safety_stop": 25,
+        "execution_failed": 25
+      }
+    },
+    "h100": {
+      "completed": 80,
+      "passed": 25,
+      "tasks": {
+        "close": {
+          "completed": 20,
+          "passed": 14
+        },
+        "open": {
+          "completed": 20,
+          "passed": 9
+        },
+        "pick": {
+          "completed": 20,
+          "passed": 2
+        },
+        "place": {
+          "completed": 20,
+          "passed": 0
+        }
+      },
+      "reasons": {
+        "success": 25,
+        "premature_done": 11,
+        "execution_failed": 18,
+        "safety_stop": 25,
+        "unsupported_release": 1
+      }
+    }
+  }
+}

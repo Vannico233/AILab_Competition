@@ -1,0 +1,15 @@
+{
+  "task": "open",
+  "slot": 0,
+  "seed": 621202600,
+  "split": "train",
+  "lighting": "full_light",
+  "changes": {
+    "left_arm_joint3_deg": -0.846766
+  },
+  "initialization": {
+    "factor": "left_arm_joint3",
+    "requested_delta": -0.846766,
+    "unit": "deg"
+  }
+}

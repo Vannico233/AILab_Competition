@@ -1,0 +1,17 @@
+{
+  "prior_turns": 8,
+  "thinking_budget_tokens": 4096,
+  "max_steps": 180,
+  "history_length": 8,
+  "cameras": [
+    "head",
+    "left_wrist",
+    "right_wrist"
+  ],
+  "image_size": [
+    384,
+    288
+  ],
+  "lighting": "full_light",
+  "fixed_torso_pitch_deg": 12
+}

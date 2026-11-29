@@ -1,0 +1,1002 @@
+[
+  {
+    "task": "open",
+    "slot": 0,
+    "attempt": 0,
+    "seed": 261420000,
+    "profile": 14,
+    "robot_local_xy_m": [
+      0.0,
+      0.00987725
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 1,
+    "attempt": 2,
+    "seed": 261420102,
+    "profile": 14,
+    "robot_local_xy_m": [
+      0.0,
+      -0.00863842
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 2,
+    "attempt": 2,
+    "seed": 261420202,
+    "profile": 14,
+    "robot_local_xy_m": [
+      0.01711722,
+      0.0
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 3,
+    "attempt": 0,
+    "seed": 261420300,
+    "profile": 14,
+    "robot_local_xy_m": [
+      -0.00798577,
+      0.0
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 4,
+    "attempt": 0,
+    "seed": 261420400,
+    "profile": 14,
+    "robot_local_xy_m": [
+      0.00673134,
+      0.00542843
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 5,
+    "attempt": 1,
+    "seed": 261420501,
+    "profile": 10,
+    "robot_local_xy_m": [
+      0.0121353,
+      -0.01378862
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 6,
+    "attempt": 3,
+    "seed": 261420603,
+    "profile": 14,
+    "robot_local_xy_m": [
+      -0.00607007,
+      0.00764077
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 7,
+    "attempt": 0,
+    "seed": 261420700,
+    "profile": 14,
+    "robot_local_xy_m": [
+      -0.01167546,
+      -0.01360636
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 8,
+    "attempt": 0,
+    "seed": 261420800,
+    "profile": 14,
+    "robot_local_xy_m": [
+      0.00900558,
+      0.00960419
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 9,
+    "attempt": 2,
+    "seed": 261420902,
+    "profile": 14,
+    "robot_local_xy_m": [
+      -0.01154172,
+      -0.0136808
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 10,
+    "attempt": 0,
+    "seed": 261421000,
+    "profile": 14,
+    "robot_local_xy_m": [
+      0.0,
+      0.01222032
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 11,
+    "attempt": 0,
+    "seed": 261421100,
+    "profile": 14,
+    "robot_local_xy_m": [
+      0.0,
+      -0.02229099
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 12,
+    "attempt": 0,
+    "seed": 261421200,
+    "profile": 14,
+    "robot_local_xy_m": [
+      0.01808436,
+      0.0
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 13,
+    "attempt": 4,
+    "seed": 261421304,
+    "profile": 14,
+    "robot_local_xy_m": [
+      -0.01889556,
+      0.0
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 14,
+    "attempt": 1,
+    "seed": 261421401,
+    "profile": 14,
+    "robot_local_xy_m": [
+      0.00521946,
+      0.0059047
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 15,
+    "attempt": 2,
+    "seed": 261421502,
+    "profile": 10,
+    "robot_local_xy_m": [
+      0.00803935,
+      -0.00804392
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 16,
+    "attempt": 1,
+    "seed": 261421601,
+    "profile": 14,
+    "robot_local_xy_m": [
+      -0.00645042,
+      0.00715949
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 17,
+    "attempt": 1,
+    "seed": 261421701,
+    "profile": 14,
+    "robot_local_xy_m": [
+      -0.01269885,
+      -0.01434907
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 18,
+    "attempt": 0,
+    "seed": 261421800,
+    "profile": 14,
+    "robot_local_xy_m": [
+      0.00739885,
+      0.00764148
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "open",
+    "slot": 19,
+    "attempt": 0,
+    "seed": 261421900,
+    "profile": 14,
+    "robot_local_xy_m": [
+      -0.01153301,
+      -0.01069447
+    ],
+    "open_extra_settle_windows": 5
+  },
+  {
+    "task": "pick",
+    "slot": 0,
+    "attempt": 0,
+    "seed": 261430000,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.0,
+      0.01694893
+    ],
+    "plate_offset_world_xy_m": [
+      -0.0116293,
+      -0.00832368
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 1,
+    "attempt": 0,
+    "seed": 261430100,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.0,
+      -0.0121191
+    ],
+    "plate_offset_world_xy_m": [
+      -0.01123015,
+      0.0081784
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 2,
+    "attempt": 0,
+    "seed": 261430200,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.01416044,
+      0.0
+    ],
+    "plate_offset_world_xy_m": [
+      0.01277871,
+      0.00956086
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 3,
+    "attempt": 0,
+    "seed": 261430300,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.01525962,
+      0.0
+    ],
+    "plate_offset_world_xy_m": [
+      -0.01309913,
+      -0.00145537
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 4,
+    "attempt": 0,
+    "seed": 261430400,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.01159721,
+      0.00969673
+    ],
+    "plate_offset_world_xy_m": [
+      -0.01393308,
+      0.0092682
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 5,
+    "attempt": 0,
+    "seed": 261430500,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.01130211,
+      -0.00961693
+    ],
+    "plate_offset_world_xy_m": [
+      -0.00089662,
+      -0.00927902
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 6,
+    "attempt": 0,
+    "seed": 261430600,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.00682631,
+      0.00892272
+    ],
+    "plate_offset_world_xy_m": [
+      0.0097837,
+      0.00109347
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 7,
+    "attempt": 0,
+    "seed": 261430700,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.01046438,
+      -0.01088779
+    ],
+    "plate_offset_world_xy_m": [
+      0.01493179,
+      0.01041191
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 8,
+    "attempt": 0,
+    "seed": 261430800,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.01153483,
+      0.0099881
+    ],
+    "plate_offset_world_xy_m": [
+      -0.01568906,
+      0.00911419
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 9,
+    "attempt": 0,
+    "seed": 261430900,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.00991544,
+      -0.01196179
+    ],
+    "plate_offset_world_xy_m": [
+      -0.01167846,
+      0.00079216
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 10,
+    "attempt": 0,
+    "seed": 261431000,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.0,
+      0.01741396
+    ],
+    "plate_offset_world_xy_m": [
+      -0.01133485,
+      -0.00850169
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 11,
+    "attempt": 0,
+    "seed": 261431100,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.0,
+      -0.01726816
+    ],
+    "plate_offset_world_xy_m": [
+      -0.01337373,
+      -0.00013538
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 12,
+    "attempt": 0,
+    "seed": 261431200,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.01336472,
+      0.0
+    ],
+    "plate_offset_world_xy_m": [
+      0.01452115,
+      0.00797579
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 13,
+    "attempt": 0,
+    "seed": 261431300,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.00986338,
+      0.0
+    ],
+    "plate_offset_world_xy_m": [
+      0.0009502,
+      0.01077959
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 14,
+    "attempt": 0,
+    "seed": 261431400,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.01319828,
+      0.01112552
+    ],
+    "plate_offset_world_xy_m": [
+      -0.01028239,
+      0.00012932
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 15,
+    "attempt": 0,
+    "seed": 261431500,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.00578109,
+      -0.00576964
+    ],
+    "plate_offset_world_xy_m": [
+      0.01201785,
+      -0.01191075
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 16,
+    "attempt": 0,
+    "seed": 261431600,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.00898023,
+      0.00860277
+    ],
+    "plate_offset_world_xy_m": [
+      0.00713565,
+      0.00131273
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 17,
+    "attempt": 0,
+    "seed": 261431700,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.00800956,
+      -0.00805956
+    ],
+    "plate_offset_world_xy_m": [
+      0.01189308,
+      -0.01122646
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 18,
+    "attempt": 0,
+    "seed": 261431800,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.00519343,
+      0.00545851
+    ],
+    "plate_offset_world_xy_m": [
+      0.01159304,
+      -0.00817276
+    ]
+  },
+  {
+    "task": "pick",
+    "slot": 19,
+    "attempt": 0,
+    "seed": 261431900,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.00938601,
+      -0.00817766
+    ],
+    "plate_offset_world_xy_m": [
+      0.01293812,
+      -0.01095805
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 0,
+    "attempt": 3,
+    "seed": 261440003,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.0,
+      0.01715854
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 1,
+    "attempt": 0,
+    "seed": 261440100,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.0,
+      -0.02232837
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 2,
+    "attempt": 0,
+    "seed": 261440200,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.01550453,
+      0.0
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 3,
+    "attempt": 0,
+    "seed": 261440300,
+    "profile": 2,
+    "robot_local_xy_m": [
+      -0.01808903,
+      0.0
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 4,
+    "attempt": 0,
+    "seed": 261440400,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.00999493,
+      0.00857091
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 5,
+    "attempt": 0,
+    "seed": 261440500,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.01253318,
+      -0.01248707
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 6,
+    "attempt": 0,
+    "seed": 261440600,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.00752212,
+      0.00653453
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 7,
+    "attempt": 0,
+    "seed": 261440700,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.00748448,
+      -0.00720141
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 8,
+    "attempt": 0,
+    "seed": 261440800,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.01442058,
+      0.01359391
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 9,
+    "attempt": 1,
+    "seed": 261440901,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.01186617,
+      -0.01128446
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 10,
+    "attempt": 0,
+    "seed": 261441000,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.0,
+      0.01437171
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 11,
+    "attempt": 0,
+    "seed": 261441100,
+    "profile": 0,
+    "robot_local_xy_m": [
+      0.0,
+      -0.02126494
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 12,
+    "attempt": 0,
+    "seed": 261441200,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.01155608,
+      0.0
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 13,
+    "attempt": 2,
+    "seed": 261441302,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.02205583,
+      0.0
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 14,
+    "attempt": 0,
+    "seed": 261441400,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.0109054,
+      0.00897952
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 15,
+    "attempt": 0,
+    "seed": 261441500,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.01038263,
+      -0.00895743
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 16,
+    "attempt": 0,
+    "seed": 261441600,
+    "profile": 2,
+    "robot_local_xy_m": [
+      -0.00855343,
+      0.00977003
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 17,
+    "attempt": 0,
+    "seed": 261441700,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.01664918,
+      -0.01491756
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 18,
+    "attempt": 0,
+    "seed": 261441800,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.01187745,
+      0.01264196
+    ]
+  },
+  {
+    "task": "close",
+    "slot": 19,
+    "attempt": 0,
+    "seed": 261441900,
+    "profile": 0,
+    "robot_local_xy_m": [
+      -0.01123133,
+      -0.01422083
+    ]
+  },
+  {
+    "task": "place",
+    "slot": 0,
+    "attempt": 0,
+    "seed": 261450000,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.0,
+      0.00342231
+    ],
+    "holder_offset_world_x_m": -0.00201468
+  },
+  {
+    "task": "place",
+    "slot": 1,
+    "attempt": 0,
+    "seed": 261450100,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.0,
+      -0.00354724
+    ],
+    "holder_offset_world_x_m": -0.00142518
+  },
+  {
+    "task": "place",
+    "slot": 2,
+    "attempt": 0,
+    "seed": 261450200,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.00100604,
+      0.0
+    ],
+    "holder_offset_world_x_m": 0.00203188
+  },
+  {
+    "task": "place",
+    "slot": 3,
+    "attempt": 0,
+    "seed": 261450300,
+    "profile": 2,
+    "robot_local_xy_m": [
+      -0.00110736,
+      0.0
+    ],
+    "holder_offset_world_x_m": -0.0014235
+  },
+  {
+    "task": "place",
+    "slot": 4,
+    "attempt": 0,
+    "seed": 261450400,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.00039859,
+      0.00048893
+    ],
+    "holder_offset_world_x_m": -0.00179999
+  },
+  {
+    "task": "place",
+    "slot": 5,
+    "attempt": 0,
+    "seed": 261450500,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.00235745,
+      -0.00217892
+    ],
+    "holder_offset_world_x_m": -0.00155144
+  },
+  {
+    "task": "place",
+    "slot": 6,
+    "attempt": 0,
+    "seed": 261450600,
+    "profile": 2,
+    "robot_local_xy_m": [
+      -0.00060703,
+      0.00142485
+    ],
+    "holder_offset_world_x_m": -0.0014537
+  },
+  {
+    "task": "place",
+    "slot": 7,
+    "attempt": 0,
+    "seed": 261450700,
+    "profile": 2,
+    "robot_local_xy_m": [
+      -0.00157434,
+      -0.00070225
+    ],
+    "holder_offset_world_x_m": 0.00221566
+  },
+  {
+    "task": "place",
+    "slot": 8,
+    "attempt": 0,
+    "seed": 261450800,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.00128773,
+      0.00183648
+    ],
+    "holder_offset_world_x_m": -0.00132371
+  },
+  {
+    "task": "place",
+    "slot": 9,
+    "attempt": 0,
+    "seed": 261450900,
+    "profile": 2,
+    "robot_local_xy_m": [
+      -0.00221494,
+      -0.00150558
+    ],
+    "holder_offset_world_x_m": 0.00098147
+  },
+  {
+    "task": "place",
+    "slot": 10,
+    "attempt": 0,
+    "seed": 261451000,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.0,
+      0.00109316
+    ],
+    "holder_offset_world_x_m": -0.00138887
+  },
+  {
+    "task": "place",
+    "slot": 11,
+    "attempt": 8,
+    "seed": 261451108,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.0,
+      -0.00090758
+    ],
+    "holder_offset_world_x_m": 0.00138049
+  },
+  {
+    "task": "place",
+    "slot": 12,
+    "attempt": 0,
+    "seed": 261451200,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.0032467,
+      0.0
+    ],
+    "holder_offset_world_x_m": 0.00208805
+  },
+  {
+    "task": "place",
+    "slot": 13,
+    "attempt": 0,
+    "seed": 261451300,
+    "profile": 2,
+    "robot_local_xy_m": [
+      -0.00318899,
+      0.0
+    ],
+    "holder_offset_world_x_m": 0.00141729
+  },
+  {
+    "task": "place",
+    "slot": 14,
+    "attempt": 8,
+    "seed": 261451408,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.0008147,
+      0.00162078
+    ],
+    "holder_offset_world_x_m": -0.0019199
+  },
+  {
+    "task": "place",
+    "slot": 15,
+    "attempt": 0,
+    "seed": 261451500,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.0015194,
+      -0.00064093
+    ],
+    "holder_offset_world_x_m": -0.00116582
+  },
+  {
+    "task": "place",
+    "slot": 16,
+    "attempt": 0,
+    "seed": 261451600,
+    "profile": 2,
+    "robot_local_xy_m": [
+      -0.00177184,
+      0.0006783
+    ],
+    "holder_offset_world_x_m": 0.00130585
+  },
+  {
+    "task": "place",
+    "slot": 17,
+    "attempt": 0,
+    "seed": 261451700,
+    "profile": 2,
+    "robot_local_xy_m": [
+      -0.00222504,
+      -0.00093174
+    ],
+    "holder_offset_world_x_m": -0.0015102
+  },
+  {
+    "task": "place",
+    "slot": 18,
+    "attempt": 0,
+    "seed": 261451800,
+    "profile": 2,
+    "robot_local_xy_m": [
+      0.00180179,
+      0.00246674
+    ],
+    "holder_offset_world_x_m": 0.00095758
+  },
+  {
+    "task": "place",
+    "slot": 19,
+    "attempt": 0,
+    "seed": 261451900,
+    "profile": 2,
+    "robot_local_xy_m": [
+      -0.00200077,
+      -0.00103854
+    ],
+    "holder_offset_world_x_m": -0.00167415
+  }
+]

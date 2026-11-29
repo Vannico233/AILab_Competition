@@ -1,0 +1,13 @@
+{
+  "task": "place",
+  "group": "station",
+  "slot": 11,
+  "seed": 261127911,
+  "manipulator": "left",
+  "observer": "right_wrist_E",
+  "changes": {
+    "robot_world_x_m": -0.002897,
+    "robot_world_y_m": 0.002504,
+    "robot_world_yaw_deg": -0.033191
+  }
+}

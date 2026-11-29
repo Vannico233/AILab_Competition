@@ -1,0 +1,188 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+over "World"
+{
+    over "Physics" (
+        prepend apiSchemas = ["PhysxSceneAPI"]
+    )
+    {
+        bool physxScene:enableCCD = true
+    }
+    over "Fridge"
+    {
+        over "Shelf" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysxContactReportAPI"]
+        )
+        {
+            bool physics:rigidBodyEnabled = true
+            bool physics:kinematicEnabled = true
+            bool physics:collisionEnabled = true
+            float physxCollision:contactOffset = 0.002
+            float physxCollision:restOffset = 0
+            float physxContactReport:threshold = 0
+        }
+    }
+    over "R1"
+    {
+        over "left_arm_link1" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_arm_link2" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_arm_link3" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_arm_link4" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_arm_link5" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_arm_link6" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_arm_link7" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_gripper_l_knuckle_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_gripper_l_inner_knuckle_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_gripper_l_finger_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_gripper_r_knuckle_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_gripper_r_inner_knuckle_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "left_gripper_r_finger_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_arm_link1" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_arm_link2" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_arm_link3" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_arm_link4" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_arm_link5" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_arm_link6" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_arm_link7" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_gripper_l_knuckle_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_gripper_l_inner_knuckle_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_gripper_l_finger_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_gripper_r_knuckle_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_gripper_r_inner_knuckle_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+        over "right_gripper_r_finger_link" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            bool physxRigidBody:enableCCD = 1
+        }
+    }
+}

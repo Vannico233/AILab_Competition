@@ -1,0 +1,95 @@
+{
+  "open": {
+    "instruction": "Face the center of the refrigerator. With the right arm staying still, grasp the green paddle with the rolled left wrist, pull the door to about 40 degrees, release and retract, reach forward until the entire left gripper clears the left side of the door, then push to the right and withdraw.",
+    "station_xy_m_yaw_deg": [
+      0.0,
+      -0.82,
+      90.0
+    ],
+    "initial_wrist": "left",
+    "expert": "experts.open",
+    "options": {
+      "y": 0.82,
+      "tilt": 65,
+      "x": -0.497,
+      "z": 0.116,
+      "score": 0.09414907469084288,
+      "seed": [
+        2.1065,
+        1.044,
+        -1.2123,
+        -0.6359,
+        -1.1675,
+        -0.1451,
+        1.4441
+      ],
+      "stroke": 74,
+      "depart": 66
+    }
+  },
+  "retrieve": {
+    "instruction": "Take the deep-well plate from the open fridge with a left side grasp. Lift and withdraw it.",
+    "station_xy_m_yaw_deg": [
+      0.0,
+      -0.82,
+      90.0
+    ],
+    "initial_wrist": "left",
+    "expert": "experts.retrieve",
+    "options": {
+      "score": 0.027902748344965866,
+      "seed": [
+        0.3638,
+        -1.4075,
+        0.3315,
+        -2.0431,
+        -0.5636,
+        0.6051,
+        -1.1111
+      ],
+      "entry": -0.105,
+      "baseline": false,
+      "prelift": 0
+    }
+  },
+  "close": {
+    "instruction": "Keep the plate in the left side grasp. Close the upper fridge door with the right hand, then withdraw the right hand.",
+    "station_xy_m_yaw_deg": [
+      -0.2012,
+      -0.9024,
+      92.916
+    ],
+    "initial_wrist": "right",
+    "expert": "experts.close",
+    "options": {
+      "score": 0.019823006277619903,
+      "station": [
+        -0.2012,
+        -0.9024,
+        92.916
+      ],
+      "seed": [
+        -1.9904,
+        1.1725,
+        1.467,
+        1.2927,
+        1.2818,
+        0.519,
+        -1.1994
+      ]
+    }
+  },
+  "handoff": {
+    "instruction": "At the table, hold the plate from the side with the left hand. Grasp it from above with the right hand, release and withdraw the left hand, then seat the plate and withdraw the right hand.",
+    "station_xy_m_yaw_deg": [
+      0.2,
+      -2.96,
+      -90
+    ],
+    "initial_wrist": "right",
+    "expert": "experts.handoff",
+    "options": {
+      "view_yaw_deg": -30
+    }
+  }
+}

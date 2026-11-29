@@ -1,0 +1,39 @@
+mdl 1.7;
+import ::df::*;
+import ::math::*;
+import ::scene::*;
+import ::state::*;
+import ::tex::*;
+
+// Backproject the continuation of the incident ray onto the surveyed room box,
+// then view its hit from the bake pinhole. All coordinates are shell object space.
+float exit_distance(float p, float d, float lo, float hi) =
+    math::abs(d) > 0.00001f ? ((d > 0.0f ? hi : lo)-p)/d : 1.0e20f;
+
+export material ShanghaiWindow(
+    uniform texture_2d panorama = texture_2d(),
+    uniform float3 bake_origin = float3(0),
+    uniform float3 room_min = float3(-1),
+    uniform float3 room_max = float3(1),
+    uniform float out_sign = 1.0f,
+    uniform float slope_x = 1.65f,
+    uniform float slope_z = 0.92f,
+    uniform float emission_gain = 1.0f
+) = let {
+    float3 p = state::transform_point(state::coordinate_internal, state::coordinate_object, state::position());
+    float3 world_view = scene::data_lookup_float3("__view_direction", float3(0));
+    float3 local_view = state::transform_vector(state::coordinate_world, state::coordinate_object, world_view);
+    float3 facing = math::abs(local_view.y) > 0.00001f ?
+        local_view * (local_view.y*out_sign > 0.0f ? 1.0f : -1.0f) : float3(0, out_sign, 0);
+    float t = math::max(0.0f, math::min(exit_distance(p.x, facing.x, room_min.x, room_max.x),
+        math::min(exit_distance(p.y, facing.y, room_min.y, room_max.y),
+        exit_distance(p.z, facing.z, room_min.z, room_max.z))));
+    float3 q = p+t*facing-bake_origin;
+    float normal_depth = math::max(0.001f, q.y*out_sign);
+    float2 uv = float2(0.5f + 0.5f*q.x*out_sign/(normal_depth*slope_x),
+                       0.5f + 0.5f*q.z/(normal_depth*slope_z));
+    color radiance = tex::lookup_color(panorama, uv, tex::wrap_clamp, tex::wrap_clamp);
+} in material(surface: material_surface(
+    scattering: bsdf(),
+    emission: material_emission(emission: df::diffuse_edf(), intensity: radiance*emission_gain,
+                                mode: intensity_radiant_exitance)));

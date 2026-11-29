@@ -1,0 +1,86 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Key" (active = false)
+    {
+    }
+    over "Sky"
+    {
+        float inputs:intensity = 1800
+        color3f inputs:color = (1, 1, 1)
+    }
+    def Scope "LabFill"
+    {
+        def DistantLight "Ceiling" (
+            prepend apiSchemas = ["ShadowAPI"]
+        )
+        {
+            float inputs:intensity = 520
+            float inputs:angle = 8
+            float inputs:specular = 0.08
+            bool inputs:shadow:enable = false
+            float3 xformOp:rotateXYZ = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        }
+        def DistantLight "Floor" (
+            prepend apiSchemas = ["ShadowAPI"]
+        )
+        {
+            float inputs:intensity = 520
+            float inputs:angle = 8
+            float inputs:specular = 0.08
+            bool inputs:shadow:enable = false
+            float3 xformOp:rotateXYZ = (180, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        }
+        def DistantLight "Front" (
+            prepend apiSchemas = ["ShadowAPI"]
+        )
+        {
+            float inputs:intensity = 520
+            float inputs:angle = 8
+            float inputs:specular = 0.08
+            bool inputs:shadow:enable = false
+            float3 xformOp:rotateXYZ = (90, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        }
+        def DistantLight "Back" (
+            prepend apiSchemas = ["ShadowAPI"]
+        )
+        {
+            float inputs:intensity = 520
+            float inputs:angle = 8
+            float inputs:specular = 0.08
+            bool inputs:shadow:enable = false
+            float3 xformOp:rotateXYZ = (-90, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        }
+        def DistantLight "Left" (
+            prepend apiSchemas = ["ShadowAPI"]
+        )
+        {
+            float inputs:intensity = 520
+            float inputs:angle = 8
+            float inputs:specular = 0.08
+            bool inputs:shadow:enable = false
+            float3 xformOp:rotateXYZ = (0, 90, 0)
+            uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        }
+        def DistantLight "Right" (
+            prepend apiSchemas = ["ShadowAPI"]
+        )
+        {
+            float inputs:intensity = 520
+            float inputs:angle = 8
+            float inputs:specular = 0.08
+            bool inputs:shadow:enable = false
+            float3 xformOp:rotateXYZ = (0, -90, 0)
+            uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        }
+    }
+}

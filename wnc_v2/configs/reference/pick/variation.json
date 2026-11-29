@@ -1,0 +1,17 @@
+{
+  "task": "retrieve",
+  "slot": 0,
+  "seed": 622202600,
+  "split": "train",
+  "lighting": "full_light",
+  "changes": {
+    "plate_x_m": 0.025802,
+    "plate_y_m": 0.0,
+    "plate_yaw_deg": 0.0
+  },
+  "initialization": {
+    "factor": "plate_x",
+    "requested_delta": 0.025802,
+    "unit": "m"
+  }
+}

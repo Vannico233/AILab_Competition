@@ -1,0 +1,49 @@
+{
+  "experiment": "scale100_e3_eval80_surface",
+  "test_manifest_sha256": "d18597dc3dce1b88bd5719e1705021993cb50cf70a34ab225d28b9227e987ccc",
+  "expected_resets_per_model": 40,
+  "results": {
+    "ascend": {
+      "completed": 40,
+      "passed": 1,
+      "tasks": {
+        "pick": {
+          "completed": 20,
+          "passed": 1
+        },
+        "place": {
+          "completed": 20,
+          "passed": 0
+        }
+      },
+      "reasons": {
+        "execution_failed": 10,
+        "safety_stop": 25,
+        "premature_done": 4,
+        "success": 1
+      }
+    },
+    "h100": {
+      "completed": 40,
+      "passed": 3,
+      "tasks": {
+        "pick": {
+          "completed": 20,
+          "passed": 3
+        },
+        "place": {
+          "completed": 20,
+          "passed": 0
+        }
+      },
+      "reasons": {
+        "safety_stop": 31,
+        "success": 3,
+        "premature_done": 1,
+        "execution_failed": 3,
+        "step_limit": 1,
+        "unsupported_release": 1
+      }
+    }
+  }
+}

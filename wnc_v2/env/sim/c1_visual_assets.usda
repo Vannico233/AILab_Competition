@@ -1,0 +1,3120 @@
+#usda 1.0
+
+over "World"
+{
+    def "C1AssetLooks"
+    {
+        def Material "M_chassis"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_chassis/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/C1AssetLooks/M_chassis/BaseColor.outputs:rgb>
+                float inputs:metallic = 1
+                float inputs:metallic.connect = </World/C1AssetLooks/M_chassis/MetalRoughness.outputs:b>
+                float inputs:roughness = 1
+                float inputs:roughness.connect = </World/C1AssetLooks/M_chassis/MetalRoughness.outputs:g>
+                token outputs:surface
+            }
+
+            def Shader "Coordinates"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "BaseColor"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/chassis_texture0.png@
+                float4 inputs:scale = (1, 1, 1, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_chassis/Coordinates.outputs:result>
+                float3 outputs:rgb
+            }
+
+            def Shader "MetalRoughness"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/chassis_texture1.png@
+                token inputs:sourceColorSpace = "raw"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_chassis/Coordinates.outputs:result>
+                float outputs:b
+                float outputs:g
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "M_sensors_mid360_blue"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_sensors_mid360_blue/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.012, 0.035, 0.145)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.32
+                token outputs:surface
+            }
+        }
+
+        def Material "M_mid360_tube"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_mid360_tube/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/C1AssetLooks/M_mid360_tube/BaseColor.outputs:rgb>
+                float inputs:metallic = 0.508
+                float inputs:metallic.connect = </World/C1AssetLooks/M_mid360_tube/MetalRoughness.outputs:b>
+                float inputs:roughness = 1
+                float inputs:roughness.connect = </World/C1AssetLooks/M_mid360_tube/MetalRoughness.outputs:g>
+                token outputs:surface
+            }
+
+            def Shader "Coordinates"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "BaseColor"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/mid360_texture0.jpg@
+                float4 inputs:scale = (1, 1, 1, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_mid360_tube/Coordinates.outputs:result>
+                float3 outputs:rgb
+            }
+
+            def Shader "MetalRoughness"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/mid360_texture1.jpg@
+                token inputs:sourceColorSpace = "raw"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_mid360_tube/Coordinates.outputs:result>
+                float outputs:b
+                float outputs:g
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "M_leg_leg1_metal_black"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_leg_leg1_metal_black/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.042929, 0.042929, 0.042929)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.33676976
+                token outputs:surface
+            }
+        }
+
+        def Material "M_leg_leg2_"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_leg_leg2_/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/C1AssetLooks/M_leg_leg2_/BaseColor.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:metallic.connect = </World/C1AssetLooks/M_leg_leg2_/MetalRoughness.outputs:b>
+                float inputs:roughness = 1
+                float inputs:roughness.connect = </World/C1AssetLooks/M_leg_leg2_/MetalRoughness.outputs:g>
+                token outputs:surface
+            }
+
+            def Shader "Coordinates"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "BaseColor"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/leg2_texture0.png@
+                float4 inputs:scale = (1, 1, 1, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_leg_leg2_/Coordinates.outputs:result>
+                float3 outputs:rgb
+            }
+
+            def Shader "MetalRoughness"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/leg2_texture1.png@
+                token inputs:sourceColorSpace = "raw"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_leg_leg2_/Coordinates.outputs:result>
+                float outputs:b
+                float outputs:g
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "M_leg_leg3_metal_black"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_leg_leg3_metal_black/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.042929, 0.042929, 0.042929)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.33676976
+                token outputs:surface
+            }
+        }
+
+        def Material "M_leg_leg4_metal_black"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_leg_leg4_metal_black/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.042929, 0.042929, 0.042929)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.33676976
+                token outputs:surface
+            }
+        }
+
+        def Material "M_torso"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_torso/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/C1AssetLooks/M_torso/BaseColor.outputs:rgb>
+                float inputs:metallic = 1
+                float inputs:metallic.connect = </World/C1AssetLooks/M_torso/MetalRoughness.outputs:b>
+                float inputs:roughness = 1
+                float inputs:roughness.connect = </World/C1AssetLooks/M_torso/MetalRoughness.outputs:g>
+                token outputs:surface
+            }
+
+            def Shader "Coordinates"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "BaseColor"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/torso_texture0.jpg@
+                float4 inputs:scale = (1, 1, 1, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_torso/Coordinates.outputs:result>
+                float3 outputs:rgb
+            }
+
+            def Shader "MetalRoughness"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/torso_texture1.jpg@
+                token inputs:sourceColorSpace = "raw"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_torso/Coordinates.outputs:result>
+                float outputs:b
+                float outputs:g
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "M_head_link2_plastic_black"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_head_link2_plastic_black/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.022599, 0.022599, 0.022599)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.5
+                token outputs:surface
+            }
+        }
+
+        def Material "M_head_link2_glacier_white"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_head_link2_glacier_white/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.85, 0.85, 0.85)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.42955327
+                token outputs:surface
+            }
+        }
+
+        def Material "M_head_link2_mirror_silver"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_head_link2_mirror_silver/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.8, 0.8, 0.8)
+                float inputs:metallic = 1
+                float inputs:roughness = 0
+                token outputs:surface
+            }
+        }
+
+        def Material "M_head_link2_glacier_428c"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_head_link2_glacier_428c/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.229002, 0.250402, 0.250402)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.8044239
+                token outputs:surface
+            }
+        }
+
+        def Material "M_head_link2_camera"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_head_link2_camera/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0, 0, 0)
+                float inputs:metallic = 0
+                float inputs:roughness = 0
+                token outputs:surface
+            }
+        }
+
+        def Material "M_arm_link1"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_link1/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.042929, 0.042929, 0.042929)
+                float inputs:metallic = 0.725086
+                float inputs:roughness = 0.33676976
+                token outputs:surface
+            }
+        }
+
+        def Material "M_arm_link2"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_link2/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/C1AssetLooks/M_arm_link2/BaseColor.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.5
+                token outputs:surface
+            }
+
+            def Shader "Coordinates"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "BaseColor"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/link2_texture0.jpg@
+                float4 inputs:scale = (1, 1, 1, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_arm_link2/Coordinates.outputs:result>
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "M_arm_link3_metal_aluminum"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_link3_metal_aluminum/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.7, 0.7, 0.7)
+                float inputs:metallic = 0.841924
+                float inputs:roughness = 0.48969072
+                token outputs:surface
+            }
+        }
+
+        def Material "M_arm_link4_metal_aluminum"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_link4_metal_aluminum/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.7, 0.7, 0.7)
+                float inputs:metallic = 0.841924
+                float inputs:roughness = 0.48969072
+                token outputs:surface
+            }
+        }
+
+        def Material "M_arm_link4_glacier_white"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_link4_glacier_white/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.85, 0.85, 0.85)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.42955327
+                token outputs:surface
+            }
+        }
+
+        def Material "M_gltf_arm_link5_glacier_white"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_gltf_arm_link5_glacier_white/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.85, 0.85, 0.85)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.42955327
+                token outputs:surface
+            }
+        }
+
+        def Material "M_arm_link6_glacier_white"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_link6_glacier_white/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.85, 0.85, 0.85)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.42955327
+                token outputs:surface
+            }
+        }
+
+        def Material "M_arm_link7_metal_aluminum"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_link7_metal_aluminum/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.7, 0.7, 0.7)
+                float inputs:metallic = 0.841924
+                float inputs:roughness = 0.48969072
+                token outputs:surface
+            }
+        }
+
+        def Material "M_arm_link7_glacier_white"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_link7_glacier_white/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.85, 0.85, 0.85)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.42955327
+                token outputs:surface
+            }
+        }
+
+        def Material "M_arm_link7_light_silver"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_link7_light_silver/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.73885, 0.73885, 0.73885)
+                float inputs:metallic = 0.8384879
+                float inputs:roughness = 0.15463924
+                token outputs:surface
+            }
+        }
+
+        def Material "M_arm_d405_stand"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_d405_stand/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.7, 0.7, 0.7)
+                float inputs:metallic = 0.841924
+                float inputs:roughness = 0.48969072
+                token outputs:surface
+            }
+        }
+
+        def Material "M_sensors_realsense_d405"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_sensors_realsense_d405/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/C1AssetLooks/M_sensors_realsense_d405/BaseColor.outputs:rgb>
+                float inputs:metallic = 1
+                float inputs:metallic.connect = </World/C1AssetLooks/M_sensors_realsense_d405/MetalRoughness.outputs:b>
+                float inputs:roughness = 1
+                float inputs:roughness.connect = </World/C1AssetLooks/M_sensors_realsense_d405/MetalRoughness.outputs:g>
+                token outputs:surface
+            }
+
+            def Shader "Coordinates"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "BaseColor"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/d405_texture0.jpg@
+                float4 inputs:scale = (1, 1, 1, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_sensors_realsense_d405/Coordinates.outputs:result>
+                float3 outputs:rgb
+            }
+
+            def Shader "MetalRoughness"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/d405_texture1.jpg@
+                token inputs:sourceColorSpace = "raw"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_sensors_realsense_d405/Coordinates.outputs:result>
+                float outputs:b
+                float outputs:g
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "M_end_effectors_galbot_gripper_flange_metal_black_001"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_end_effectors_galbot_gripper_flange_metal_black_001/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.042929, 0.042929, 0.042929)
+                float inputs:metallic = 0.725086
+                float inputs:roughness = 0.33676976
+                token outputs:surface
+            }
+        }
+
+        def Material "M_end_effectors_galbot_gripper_base_link_plastic_black"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_end_effectors_galbot_gripper_base_link_plastic_black/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.022599, 0.022599, 0.022599)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.5
+                token outputs:surface
+            }
+        }
+
+        def Material "M_end_effectors_galbot_gripper_base_link_metal_black"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_end_effectors_galbot_gripper_base_link_metal_black/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.042929, 0.042929, 0.042929)
+                float inputs:metallic = 0.725086
+                float inputs:roughness = 0.33676976
+                token outputs:surface
+            }
+        }
+
+        def Material "M_end_effectors_galbot_gripper_link1_metal_aluminum_005"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_metal_aluminum_005/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.820788, 0.820788, 0.820788)
+                float inputs:metallic = 0.841924
+                float inputs:roughness = 0.48969072
+                token outputs:surface
+            }
+        }
+
+        def Material "M_end_effectors_galbot_gripper_link1_light_silver"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_light_silver/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.73885, 0.73885, 0.73885)
+                float inputs:metallic = 0.8384879
+                float inputs:roughness = 0.15463924
+                token outputs:surface
+            }
+        }
+
+        def Material "M_end_effectors_galbot_gripper_link2_metal_aluminum"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_metal_aluminum/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.820788, 0.820788, 0.820788)
+                float inputs:metallic = 0.841924
+                float inputs:roughness = 0.48969072
+                token outputs:surface
+            }
+        }
+
+        def Material "M_end_effectors_galbot_gripper_link2_light_silver"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_light_silver/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.73885, 0.73885, 0.73885)
+                float inputs:metallic = 0.8384879
+                float inputs:roughness = 0.15463924
+                token outputs:surface
+            }
+        }
+
+        def Material "M_end_effectors_galbot_gripper_link3_plastic_black"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_plastic_black/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.022599, 0.022599, 0.022599)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.5
+                token outputs:surface
+            }
+        }
+
+        def Material "M_end_effectors_galbot_gripper_link3_light_silver_001"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_light_silver_001/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.73885, 0.73885, 0.73885)
+                float inputs:metallic = 0.8384879
+                float inputs:roughness = 0.15463924
+                token outputs:surface
+            }
+        }
+
+        def Material "M_end_effectors_galbot_gripper_link3_metal_aluminum_001"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_metal_aluminum_001/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.820788, 0.820788, 0.820788)
+                float inputs:metallic = 0.841924
+                float inputs:roughness = 0.48969072
+                token outputs:surface
+            }
+        }
+
+        def Material "M_arm_link2_right_glacier_white_001"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_arm_link2_right_glacier_white_001/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.85, 0.85, 0.85)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.42955327
+                token outputs:surface
+            }
+        }
+
+        def Material "M_components_omniwheel_10_black_003"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_components_omniwheel_10_black_003/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.012315243, 0.012315243, 0.012315243)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.5
+                token outputs:surface
+            }
+        }
+
+        def Material "M_components_omniwheel_10_silver_003"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_components_omniwheel_10_silver_003/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                float inputs:metallic = 1
+                float inputs:roughness = 0.5
+                token outputs:surface
+            }
+        }
+
+        def Material "M_subwheel"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/M_subwheel/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/C1AssetLooks/M_subwheel/BaseColor.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:metallic.connect = </World/C1AssetLooks/M_subwheel/MetalRoughness.outputs:b>
+                float inputs:roughness = 1
+                float inputs:roughness.connect = </World/C1AssetLooks/M_subwheel/MetalRoughness.outputs:g>
+                token outputs:surface
+            }
+
+            def Shader "Coordinates"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "BaseColor"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/omniwheel_10_texture0.jpg@
+                float4 inputs:scale = (1, 1, 1, 1)
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_subwheel/Coordinates.outputs:result>
+                float3 outputs:rgb
+            }
+
+            def Shader "MetalRoughness"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/robots/galbot_one_golf_official_7c06d4ddc9c9/usd/Textures/omniwheel_10_texture1.jpg@
+                token inputs:sourceColorSpace = "raw"
+                float2 inputs:st.connect = </World/C1AssetLooks/M_subwheel/Coordinates.outputs:result>
+                float outputs:b
+                float outputs:g
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "FridgeEnergyLabel"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/FridgeEnergyLabel/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/C1AssetLooks/FridgeEnergyLabel/LabelImage.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.52
+                token outputs:surface
+            }
+
+            def Shader "Coordinates"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "LabelImage"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/environments/astranav_shanghai_lab_20261124_171226/SceneData/Supplied/Refrigerator/base_usd/textures/EnergyLabel.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/C1AssetLooks/FridgeEnergyLabel/Coordinates.outputs:result>
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "FridgeChigo"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/FridgeChigo/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/C1AssetLooks/FridgeChigo/LabelImage.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:opacity.connect = </World/C1AssetLooks/FridgeChigo/LabelImage.outputs:a>
+                float inputs:roughness = 0.52
+                token outputs:surface
+            }
+
+            def Shader "Coordinates"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "LabelImage"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/environments/astranav_shanghai_lab_20261124_171226/SceneData/Supplied/Refrigerator/base_usd/textures/Chigo.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/C1AssetLooks/FridgeChigo/Coordinates.outputs:result>
+                float outputs:a
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "FridgeNotice"
+        {
+            token outputs:surface.connect = </World/C1AssetLooks/FridgeNotice/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 1, 1)
+                color3f inputs:diffuseColor.connect = </World/C1AssetLooks/FridgeNotice/LabelImage.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.52
+                token outputs:surface
+            }
+
+            def Shader "Coordinates"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "LabelImage"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./AILAB_Competition_Assets/assets/environments/astranav_shanghai_lab_20261124_171226/SceneData/Supplied/Refrigerator/base_usd/textures/Notice.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/C1AssetLooks/FridgeNotice/Coordinates.outputs:result>
+                float3 outputs:rgb
+            }
+        }
+    }
+
+    over "R1"
+    {
+        over "base_link"
+        {
+            over "visuals"
+            {
+                over "chassis" (
+                    instanceable = false
+                )
+                {
+                    over "mesh" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_chassis>
+                    }
+                }
+
+                over "mid360" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_1"
+                    {
+                        over "M_sensors_mid360_blue" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_sensors_mid360_blue>
+                        }
+
+                        over "M_mid360_tube" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_mid360_tube>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "leg_link1"
+        {
+            over "visuals"
+            {
+                over "leg1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_5" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_leg_leg1_metal_black>
+                    }
+                }
+            }
+        }
+
+        over "leg_link2"
+        {
+            over "visuals"
+            {
+                over "leg2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_9" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_leg_leg2_>
+                    }
+                }
+            }
+        }
+
+        over "leg_link3"
+        {
+            over "visuals"
+            {
+                over "leg3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_12" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_leg_leg3_metal_black>
+                    }
+                }
+            }
+        }
+
+        over "leg_link4"
+        {
+            over "visuals"
+            {
+                over "leg4" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_15" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_leg_leg4_metal_black>
+                    }
+                }
+            }
+        }
+
+        over "leg_link5"
+        {
+            over "visuals"
+            {
+                over "torso" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_17" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_torso>
+                    }
+                }
+            }
+        }
+
+        over "head_link2"
+        {
+            over "visuals"
+            {
+                over "head_link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_20"
+                    {
+                        over "M_head_link2_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_head_link2_plastic_black>
+                        }
+
+                        over "M_head_link2_glacier_white" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_head_link2_glacier_white>
+                        }
+
+                        over "M_head_link2_mirror_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_head_link2_mirror_silver>
+                        }
+
+                        over "M_head_link2_glacier_428c" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_head_link2_glacier_428c>
+                        }
+
+                        over "M_head_link2_camera" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_head_link2_camera>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link1"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_22" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link1>
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link2"
+        {
+            over "visuals"
+            {
+                over "link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_27" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link2>
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link3"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_31" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link3_metal_aluminum>
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link4"
+        {
+            over "visuals"
+            {
+                over "link4" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_35"
+                    {
+                        over "M_arm_link4_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link4_metal_aluminum>
+                        }
+
+                        over "M_arm_link4_glacier_white" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link4_glacier_white>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link5"
+        {
+            over "visuals"
+            {
+                over "link5" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_38" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_gltf_arm_link5_glacier_white>
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link6"
+        {
+            over "visuals"
+            {
+                over "link6" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_45" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link6_glacier_white>
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link7"
+        {
+            over "visuals"
+            {
+                over "link7" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_47"
+                    {
+                        over "M_arm_link7_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_metal_aluminum>
+                        }
+
+                        over "M_arm_link7_glacier_white" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_glacier_white>
+                        }
+
+                        over "M_arm_link7_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_light_silver>
+                        }
+                    }
+                }
+
+                over "d405_stand" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_48" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_d405_stand>
+                    }
+                }
+
+                over "d405" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_49" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_sensors_realsense_d405>
+                    }
+                }
+
+                over "flange" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_50" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_flange_metal_black_001>
+                    }
+                }
+
+                over "base_link" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_51"
+                    {
+                        over "M_end_effectors_galbot_gripper_base_link_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_base_link_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_base_link_metal_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_base_link_metal_black>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_r_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_60"
+                    {
+                        over "M_end_effectors_galbot_gripper_link1_metal_aluminum_005" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_metal_aluminum_005>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link1_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_l_inner_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_69"
+                    {
+                        over "M_end_effectors_galbot_gripper_link2_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_metal_aluminum>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link2_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_l_finger_link"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_70"
+                    {
+                        over "M_end_effectors_galbot_gripper_link3_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_light_silver_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_light_silver_001>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_metal_aluminum_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_metal_aluminum_001>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_l_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_60"
+                    {
+                        over "M_end_effectors_galbot_gripper_link1_metal_aluminum_005" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_metal_aluminum_005>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link1_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_r_inner_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_69"
+                    {
+                        over "M_end_effectors_galbot_gripper_link2_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_metal_aluminum>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link2_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_r_finger_link"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_70"
+                    {
+                        over "M_end_effectors_galbot_gripper_link3_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_light_silver_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_light_silver_001>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_metal_aluminum_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_metal_aluminum_001>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link1"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_22" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link1>
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link2"
+        {
+            over "visuals"
+            {
+                over "link2_right" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_74" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link2_right_glacier_white_001>
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link3"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_31" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link3_metal_aluminum>
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link4"
+        {
+            over "visuals"
+            {
+                over "link4" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_35"
+                    {
+                        over "M_arm_link4_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link4_metal_aluminum>
+                        }
+
+                        over "M_arm_link4_glacier_white" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link4_glacier_white>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link5"
+        {
+            over "visuals"
+            {
+                over "link5" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_38" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_gltf_arm_link5_glacier_white>
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link6"
+        {
+            over "visuals"
+            {
+                over "link6" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_45" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link6_glacier_white>
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link7"
+        {
+            over "visuals"
+            {
+                over "link7" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_47"
+                    {
+                        over "M_arm_link7_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_metal_aluminum>
+                        }
+
+                        over "M_arm_link7_glacier_white" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_glacier_white>
+                        }
+
+                        over "M_arm_link7_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_light_silver>
+                        }
+                    }
+                }
+
+                over "d405_stand" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_48" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_d405_stand>
+                    }
+                }
+
+                over "d405" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_49" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_sensors_realsense_d405>
+                    }
+                }
+
+                over "flange" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_50" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_flange_metal_black_001>
+                    }
+                }
+
+                over "base_link" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_51"
+                    {
+                        over "M_end_effectors_galbot_gripper_base_link_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_base_link_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_base_link_metal_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_base_link_metal_black>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_r_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_60"
+                    {
+                        over "M_end_effectors_galbot_gripper_link1_metal_aluminum_005" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_metal_aluminum_005>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link1_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_l_inner_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_69"
+                    {
+                        over "M_end_effectors_galbot_gripper_link2_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_metal_aluminum>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link2_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_l_finger_link"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_70"
+                    {
+                        over "M_end_effectors_galbot_gripper_link3_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_light_silver_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_light_silver_001>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_metal_aluminum_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_metal_aluminum_001>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_l_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_60"
+                    {
+                        over "M_end_effectors_galbot_gripper_link1_metal_aluminum_005" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_metal_aluminum_005>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link1_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_r_inner_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_69"
+                    {
+                        over "M_end_effectors_galbot_gripper_link2_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_metal_aluminum>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link2_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_r_finger_link"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_70"
+                    {
+                        over "M_end_effectors_galbot_gripper_link3_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_light_silver_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_light_silver_001>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_metal_aluminum_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_metal_aluminum_001>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "wheel_1"
+        {
+            over "visuals"
+            {
+                over "omniwheel_10" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_78"
+                    {
+                        over "M_components_omniwheel_10_black_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_black_003>
+                        }
+
+                        over "M_components_omniwheel_10_silver_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_silver_003>
+                        }
+
+                        over "M_subwheel" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_subwheel>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "wheel_2"
+        {
+            over "visuals"
+            {
+                over "omniwheel_10" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_78"
+                    {
+                        over "M_components_omniwheel_10_black_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_black_003>
+                        }
+
+                        over "M_components_omniwheel_10_silver_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_silver_003>
+                        }
+
+                        over "M_subwheel" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_subwheel>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "wheel_3"
+        {
+            over "visuals"
+            {
+                over "omniwheel_10" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_78"
+                    {
+                        over "M_components_omniwheel_10_black_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_black_003>
+                        }
+
+                        over "M_components_omniwheel_10_silver_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_silver_003>
+                        }
+
+                        over "M_subwheel" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_subwheel>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "wheel_4"
+        {
+            over "visuals"
+            {
+                over "omniwheel_10" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_78"
+                    {
+                        over "M_components_omniwheel_10_black_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_black_003>
+                        }
+
+                        over "M_components_omniwheel_10_silver_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_silver_003>
+                        }
+
+                        over "M_subwheel" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_subwheel>
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    over "R2"
+    {
+        over "base_link"
+        {
+            over "visuals"
+            {
+                over "chassis" (
+                    instanceable = false
+                )
+                {
+                    over "mesh" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_chassis>
+                    }
+                }
+
+                over "mid360" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_1"
+                    {
+                        over "M_sensors_mid360_blue" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_sensors_mid360_blue>
+                        }
+
+                        over "M_mid360_tube" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_mid360_tube>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "leg_link1"
+        {
+            over "visuals"
+            {
+                over "leg1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_5" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_leg_leg1_metal_black>
+                    }
+                }
+            }
+        }
+
+        over "leg_link2"
+        {
+            over "visuals"
+            {
+                over "leg2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_9" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_leg_leg2_>
+                    }
+                }
+            }
+        }
+
+        over "leg_link3"
+        {
+            over "visuals"
+            {
+                over "leg3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_12" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_leg_leg3_metal_black>
+                    }
+                }
+            }
+        }
+
+        over "leg_link4"
+        {
+            over "visuals"
+            {
+                over "leg4" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_15" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_leg_leg4_metal_black>
+                    }
+                }
+            }
+        }
+
+        over "leg_link5"
+        {
+            over "visuals"
+            {
+                over "torso" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_17" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_torso>
+                    }
+                }
+            }
+        }
+
+        over "head_link2"
+        {
+            over "visuals"
+            {
+                over "head_link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_20"
+                    {
+                        over "M_head_link2_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_head_link2_plastic_black>
+                        }
+
+                        over "M_head_link2_glacier_white" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_head_link2_glacier_white>
+                        }
+
+                        over "M_head_link2_mirror_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_head_link2_mirror_silver>
+                        }
+
+                        over "M_head_link2_glacier_428c" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_head_link2_glacier_428c>
+                        }
+
+                        over "M_head_link2_camera" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_head_link2_camera>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link1"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_22" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link1>
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link2"
+        {
+            over "visuals"
+            {
+                over "link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_27" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link2>
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link3"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_31" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link3_metal_aluminum>
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link4"
+        {
+            over "visuals"
+            {
+                over "link4" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_35"
+                    {
+                        over "M_arm_link4_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link4_metal_aluminum>
+                        }
+
+                        over "M_arm_link4_glacier_white" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link4_glacier_white>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link5"
+        {
+            over "visuals"
+            {
+                over "link5" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_38" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_gltf_arm_link5_glacier_white>
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link6"
+        {
+            over "visuals"
+            {
+                over "link6" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_45" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link6_glacier_white>
+                    }
+                }
+            }
+        }
+
+        over "left_arm_link7"
+        {
+            over "visuals"
+            {
+                over "link7" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_47"
+                    {
+                        over "M_arm_link7_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_metal_aluminum>
+                        }
+
+                        over "M_arm_link7_glacier_white" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_glacier_white>
+                        }
+
+                        over "M_arm_link7_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_light_silver>
+                        }
+                    }
+                }
+
+                over "d405_stand" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_48" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_d405_stand>
+                    }
+                }
+
+                over "d405" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_49" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_sensors_realsense_d405>
+                    }
+                }
+
+                over "flange" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_50" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_flange_metal_black_001>
+                    }
+                }
+
+                over "base_link" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_51"
+                    {
+                        over "M_end_effectors_galbot_gripper_base_link_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_base_link_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_base_link_metal_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_base_link_metal_black>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_r_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_60"
+                    {
+                        over "M_end_effectors_galbot_gripper_link1_metal_aluminum_005" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_metal_aluminum_005>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link1_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_l_inner_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_69"
+                    {
+                        over "M_end_effectors_galbot_gripper_link2_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_metal_aluminum>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link2_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_l_finger_link"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_70"
+                    {
+                        over "M_end_effectors_galbot_gripper_link3_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_light_silver_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_light_silver_001>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_metal_aluminum_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_metal_aluminum_001>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_l_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_60"
+                    {
+                        over "M_end_effectors_galbot_gripper_link1_metal_aluminum_005" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_metal_aluminum_005>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link1_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_r_inner_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_69"
+                    {
+                        over "M_end_effectors_galbot_gripper_link2_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_metal_aluminum>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link2_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "left_gripper_r_finger_link"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_70"
+                    {
+                        over "M_end_effectors_galbot_gripper_link3_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_light_silver_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_light_silver_001>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_metal_aluminum_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_metal_aluminum_001>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link1"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_22" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link1>
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link2"
+        {
+            over "visuals"
+            {
+                over "link2_right" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_74" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link2_right_glacier_white_001>
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link3"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_31" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link3_metal_aluminum>
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link4"
+        {
+            over "visuals"
+            {
+                over "link4" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_35"
+                    {
+                        over "M_arm_link4_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link4_metal_aluminum>
+                        }
+
+                        over "M_arm_link4_glacier_white" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link4_glacier_white>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link5"
+        {
+            over "visuals"
+            {
+                over "link5" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_38" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_gltf_arm_link5_glacier_white>
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link6"
+        {
+            over "visuals"
+            {
+                over "link6" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_45" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_link6_glacier_white>
+                    }
+                }
+            }
+        }
+
+        over "right_arm_link7"
+        {
+            over "visuals"
+            {
+                over "link7" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_47"
+                    {
+                        over "M_arm_link7_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_metal_aluminum>
+                        }
+
+                        over "M_arm_link7_glacier_white" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_glacier_white>
+                        }
+
+                        over "M_arm_link7_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_arm_link7_light_silver>
+                        }
+                    }
+                }
+
+                over "d405_stand" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_48" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_arm_d405_stand>
+                    }
+                }
+
+                over "d405" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_49" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_sensors_realsense_d405>
+                    }
+                }
+
+                over "flange" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_50" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_flange_metal_black_001>
+                    }
+                }
+
+                over "base_link" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_51"
+                    {
+                        over "M_end_effectors_galbot_gripper_base_link_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_base_link_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_base_link_metal_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_base_link_metal_black>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_r_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_60"
+                    {
+                        over "M_end_effectors_galbot_gripper_link1_metal_aluminum_005" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_metal_aluminum_005>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link1_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_l_inner_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_69"
+                    {
+                        over "M_end_effectors_galbot_gripper_link2_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_metal_aluminum>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link2_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_l_finger_link"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_70"
+                    {
+                        over "M_end_effectors_galbot_gripper_link3_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_light_silver_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_light_silver_001>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_metal_aluminum_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_metal_aluminum_001>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_l_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link1" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_60"
+                    {
+                        over "M_end_effectors_galbot_gripper_link1_metal_aluminum_005" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_metal_aluminum_005>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link1_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link1_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_r_inner_knuckle_link"
+        {
+            over "visuals"
+            {
+                over "link2" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_69"
+                    {
+                        over "M_end_effectors_galbot_gripper_link2_metal_aluminum" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_metal_aluminum>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link2_light_silver" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link2_light_silver>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "right_gripper_r_finger_link"
+        {
+            over "visuals"
+            {
+                over "link3" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_70"
+                    {
+                        over "M_end_effectors_galbot_gripper_link3_plastic_black" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_plastic_black>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_light_silver_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_light_silver_001>
+                        }
+
+                        over "M_end_effectors_galbot_gripper_link3_metal_aluminum_001" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_end_effectors_galbot_gripper_link3_metal_aluminum_001>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "wheel_1"
+        {
+            over "visuals"
+            {
+                over "omniwheel_10" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_78"
+                    {
+                        over "M_components_omniwheel_10_black_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_black_003>
+                        }
+
+                        over "M_components_omniwheel_10_silver_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_silver_003>
+                        }
+
+                        over "M_subwheel" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_subwheel>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "wheel_2"
+        {
+            over "visuals"
+            {
+                over "omniwheel_10" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_78"
+                    {
+                        over "M_components_omniwheel_10_black_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_black_003>
+                        }
+
+                        over "M_components_omniwheel_10_silver_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_silver_003>
+                        }
+
+                        over "M_subwheel" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_subwheel>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "wheel_3"
+        {
+            over "visuals"
+            {
+                over "omniwheel_10" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_78"
+                    {
+                        over "M_components_omniwheel_10_black_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_black_003>
+                        }
+
+                        over "M_components_omniwheel_10_silver_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_silver_003>
+                        }
+
+                        over "M_subwheel" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_subwheel>
+                        }
+                    }
+                }
+            }
+        }
+
+        over "wheel_4"
+        {
+            over "visuals"
+            {
+                over "omniwheel_10" (
+                    instanceable = false
+                )
+                {
+                    over "mesh_78"
+                    {
+                        over "M_components_omniwheel_10_black_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_black_003>
+                        }
+
+                        over "M_components_omniwheel_10_silver_003" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_components_omniwheel_10_silver_003>
+                        }
+
+                        over "M_subwheel" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            custom rel material:binding = </World/C1AssetLooks/M_subwheel>
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    over "UpperDoor"
+    {
+        def Mesh "EnergyLabel" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [4, 4]
+            int[] faceVertexIndices = [4, 1, 2, 5, 0, 4, 5, 3]
+            rel material:binding = </World/C1AssetLooks/FridgeEnergyLabel>
+            point3f[] points = [(-0.10516688, -0.0009999997, 0.34950006), (-0.036166877, -0.0009999997, 0.34950006), (-0.036166877, -0.0009999997, 0.47450006), (-0.10516688, -0.0009999997, 0.47450006), (-0.041705042, -0.0009999997, 0.34950006), (-0.041705042, -0.0009999997, 0.47450006)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0.91973674, 0), (0.91973674, 1)] (
+                interpolation = "faceVarying"
+            )
+            int[] primvars:st:indices = [4, 1, 2, 5, 0, 4, 5, 3]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Chigo" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/C1AssetLooks/FridgeChigo>
+            point3f[] points = [(-0.26416692, -0.0009999997, 0.37559998), (-0.17916688, -0.0009999997, 0.37559998), (-0.17916688, -0.0009999997, 0.39240015), (-0.26416692, -0.0009999997, 0.39240015)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            int[] primvars:st:indices = [0, 1, 2, 3]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Notice" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/C1AssetLooks/FridgeNotice>
+            point3f[] points = [(-0.39466694, -0.0009999997, 0.40900004), (-0.34066692, -0.0009999997, 0.40900004), (-0.34066692, -0.0009999997, 0.46700013), (-0.39466694, -0.0009999997, 0.46700013)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            int[] primvars:st:indices = [0, 1, 2, 3]
+            uniform token subdivisionScheme = "none"
+        }
+    }
+}
+

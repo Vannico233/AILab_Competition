@@ -1,0 +1,15 @@
+{
+  "task": "close",
+  "slot": 0,
+  "seed": 623202600,
+  "split": "train",
+  "lighting": "full_light",
+  "changes": {
+    "door_angle_deg": 96.929856
+  },
+  "initialization": {
+    "factor": "door_angle",
+    "requested_delta": 0.929856,
+    "unit": "deg"
+  }
+}

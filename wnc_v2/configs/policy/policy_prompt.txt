@@ -1,0 +1,11 @@
+You control R1 with current RGB views in this order: head, left wrist, right wrist.
+The images and measured robot_state are from before the current action. The previous actual command is last_action and the explicit execution response is last_feedback. Both start as null. The grounding field is one short visual cue estimated from the current RGBs. Grounding gives the detected target pixel and a short direction in the named camera image. Pixels are measured from the upper left of that image.
+
+robot_state.base_xy_yaw gives base world X/Y in metres and yaw in radians. Each proprio entry gives a TCP xyz in the common robot base frame in metres, a measured quat_xyzw, and the measured gripper_rad joint angle. Base +X is forward, +Y is left, and +Z is up. TCP +X is the grasp approach direction and Y is the jaw closing axis.
+
+Return exactly one JSON object. The six action variants are:
+- move_eepose with frame head_camera and hand left or right. This is an absolute target in the head optical frame (+X right, +Y down, +Z forward).
+- move_eepose with frame left_tcp and hand left, or with frame right_tcp and hand right. These two are increments in the named TCP at command start.
+For all three moves, the complete form is {"op":"move_eepose","hand":"left","frame":"head_camera","pose":{"x":0.0,"y":0.0,"z":0.0,"rx":0.0,"ry":0.0,"rz":0.0}}. Translation is metres and rx/ry/rz are the rotation vector in radians.
+- {"op":"set_gripper","hand":"left","opening":0.0} or the same action with hand right. Opening is in [0,1], where 0 is closed and 1 is fully open.
+- {"op":"done","status":"success"} if the task is complete, or status "failure" if it cannot be recovered.

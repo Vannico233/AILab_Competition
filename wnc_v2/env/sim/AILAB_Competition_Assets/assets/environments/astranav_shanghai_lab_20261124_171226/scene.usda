@@ -1,0 +1,3299 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary renderSettings = {
+            bool "rtx:post:histogram:enabled" = 0
+            double "rtx:post:tonemap:exposureTime" = 0.016666666666666666
+            double "rtx:post:tonemap:fNumber" = 4
+            double "rtx:post:tonemap:filmIso" = 160
+            int "rtx:post:tonemap:op" = 6
+            string "rtx:rendermode" = "RealTimePathTracing"
+        }
+    }
+    defaultPrim = "Scene"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Scene" (
+    prepend references = @./SceneData/Meshes/scene_root.usdc@</Scene>
+)
+{
+    over "Meshes"
+    {
+        over "laboratory_0000"
+        {
+            over "mobile_table_0000"
+            {
+                matrix4d xformOp:transform = ( (2.220446049250313e-16, 1, 0, 0), (-1, 2.220446049250313e-16, 0, 0), (0, 0, 1, 0), (2.011, -2.19, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                over "Meshes"
+                {
+                    over "mobile_table_0000"
+                    {
+                        over "mesh_0000" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0001" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0002" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0003" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0004" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0005" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0006" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0007" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0008" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0009" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0010" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0011" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0012" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0013" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0014" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0015" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0016" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0017" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0018" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0019" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0020" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0021" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0022" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0023" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0024" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0025" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0026" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0027" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0028" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0029" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0030" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0031" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0032" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0033" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0034" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0035" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0036" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0037" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0038" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0039" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0040" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0041" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0042" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0043" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0044" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0045" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0046" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0047" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0048" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0049" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0050" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0051" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0052" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0053" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0054" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0055" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0056" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0057" (
+                            active = false
+                        )
+                        {
+                        }
+                    }
+
+                    def Xform "Stock" (
+                        references = @./SceneData/Supplied/MobileTable/simready.usd@
+                    )
+                    {
+                        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                        matrix4d xformOp:transform:registration = ( (2.220446049250313e-16, 1, 0, 0), (-1, 2.220446049250313e-16, 0, 0), (0, 0, 1, 0), (2.011, -2.19, 0, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                        over "Body"
+                        {
+                            bool physics:rigidBodyEnabled = 0
+                        }
+
+                        over "env_light" (
+                            active = false
+                        )
+                        {
+                        }
+                    }
+                }
+            }
+
+            over "locating_fixture_0000"
+            {
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (2.011, -2.19, 0.722, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                over "Meshes"
+                {
+                    over "locating_fixture_0000"
+                    {
+                        over "mesh_0000" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0001" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0002" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0003" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0004" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0005" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0006" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0007" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0008"
+                        {
+                            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-4.1723247079517023e-10, -0.0024999966025354148, 0.001500000064820095, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0009"
+                        {
+                            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-4.1723247079517023e-10, 0.0024999966025354148, 0.001500000064820095, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0010"
+                        {
+                            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (4.1723247079517023e-10, -0.0024999966025354148, 0.001500000064820095, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0011"
+                        {
+                            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (4.1723247079517023e-10, 0.0024999966025354148, 0.001500000064820095, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0012"
+                        {
+                            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.0078000010579826196, -0.0027999997973440216, -1.1102230246251565e-16, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0013"
+                        {
+                            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.0078000010579826196, -0.0027999997973440216, -1.1102230246251565e-16, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0014"
+                        {
+                            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.0078000010579826196, 0.0027999997973440216, -1.1102230246251565e-16, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0015"
+                        {
+                            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.0078000010579826196, 0.0027999997973440216, -1.1102230246251565e-16, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+                    }
+
+                    def Xform "Stock" (
+                        references = @./SceneData/Supplied/LocatingBase/simready.usd@
+                    )
+                    {
+                        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                        matrix4d xformOp:transform:registration = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (2.011, -2.19, 0.722, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                        over "Body"
+                        {
+                            bool physics:rigidBodyEnabled = 0
+                        }
+
+                        over "env_light" (
+                            active = false
+                        )
+                        {
+                        }
+                    }
+                }
+            }
+
+            over "fire_cabinet_0000"
+            {
+                matrix4d xformOp:transform = ( (-1, 1.2246467991473532e-16, 0, 0), (-1.2246467991473532e-16, -1, 0, 0), (0, 0, 1, 0), (2.88, -3.46, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                over "Meshes"
+                {
+                    over "fire_cabinet_0000"
+                    {
+                        over "mesh_0000" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0001" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0002" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0003" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0004" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0005" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0006" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0007" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0008" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0009" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0010" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0011" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0012" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0013" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0014" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0015" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0016" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0017" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0018" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0019" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0020" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0021" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0022" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0023" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0024" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0025" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0026" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0027" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0028" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0029" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0030" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0031" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0032" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0033" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0034" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0035" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0036" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0037" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0038" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0039" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0040" (
+                            active = false
+                        )
+                        {
+                        }
+                    }
+
+                    def Xform "Stock" (
+                        references = @./SceneData/Supplied/FireCabinet/simready.usd@
+                    )
+                    {
+                        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                        matrix4d xformOp:transform:registration = ( (-1, 1.2246467991473532e-16, 0, 0), (-1.2246467991473532e-16, -1, 0, 0), (0, 0, 1, 0), (2.88, -3.46, 0, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                        over "Body"
+                        {
+                            bool physics:rigidBodyEnabled = 0
+                        }
+
+                        over "env_light" (
+                            active = false
+                        )
+                        {
+                        }
+                    }
+                }
+            }
+
+            over "fire_cabinet_0001"
+            {
+                matrix4d xformOp:transform = ( (2.220446049250313e-16, 1, 0, 0), (-1, 2.220446049250313e-16, 0, 0), (0, 0, 1, 0), (-5.69, -7.25, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                over "Meshes"
+                {
+                    over "fire_cabinet_0001"
+                    {
+                        over "mesh_0000" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0001" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0002" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0003" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0004" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0005" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0006" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0007" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0008" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0009" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0010" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0011" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0012" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0013" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0014" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0015" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0016" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0017" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0018" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0019" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0020" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0021" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0022" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0023" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0024" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0025" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0026" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0027" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0028" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0029" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0030" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0031" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0032" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0033" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0034" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0035" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0036" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0037" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0038" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0039" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0040" (
+                            active = false
+                        )
+                        {
+                        }
+                    }
+
+                    def Xform "Stock" (
+                        references = @./SceneData/Supplied/FireCabinet/simready.usd@
+                    )
+                    {
+                        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                        matrix4d xformOp:transform:registration = ( (2.220446049250313e-16, 1, 0, 0), (-1, 2.220446049250313e-16, 0, 0), (0, 0, 1, 0), (-5.69, -7.25, 0, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                        over "Body"
+                        {
+                            bool physics:rigidBodyEnabled = 0
+                        }
+
+                        over "env_light" (
+                            active = false
+                        )
+                        {
+                        }
+                    }
+                }
+            }
+
+            over "refrigerator_0000"
+            {
+                matrix4d xformOp:transform = ( (2.220446049250313e-16, -1, 0, 0), (1, 2.220446049250313e-16, 0, 0), (0, 0, 1, 0), (1.805, 1.057, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                over "Meshes"
+                {
+                    over "refrigerator_0000"
+                    {
+                        over "mesh_0000" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0001" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0002" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0003" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0004" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0005" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0006" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0007" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0008" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0009" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0010" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0011" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0012" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0013" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0014" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0015" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0016" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0017" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0018" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0019" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0020" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0021" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0022" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0023" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0024" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0025" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0026" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0027" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0028" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0029" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0030" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0031" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0032" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0033" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0034" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0035" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0036" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0037" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0038" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0039" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0040" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0041" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0042" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0043" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0044" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0045" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0046" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0047" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0048" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0049" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0050" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0051" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0052" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0053" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0054" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0055" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0056" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0057" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0058" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0059" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0060" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0061" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0062" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0063" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0064" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0065" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0066" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0067" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0068" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0069" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0070" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0071" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0072" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0073" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0074" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0075" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0076" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0077" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0078" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0079"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0080"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0081"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0082"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0083"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0084"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0085"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0086"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0087"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0088"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0089"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0090"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0091"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0092"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0093"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0094"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0095"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0096"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+
+                        over "mesh_0097"
+                        {
+                            matrix4d xformOp:transform = ( (0.9686451612412341, 0, 0, 0), (0, 1.0320829959862052, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+                        }
+                    }
+
+                    def Xform "Stock" (
+                        references = @./SceneData/Supplied/Refrigerator/simready.usd@
+                    )
+                    {
+                        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                        matrix4d xformOp:transform:registration = ( (2.220446049250313e-16, -1, 0, 0), (1, 2.220446049250313e-16, 0, 0), (0, 0, 1, 0), (1.805, 1.057, 0, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                        over "env_light" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "Joints"
+                        {
+                            over "CabinetMount"
+                            {
+                                point3f physics:localPos0 = (1.805, 1.057, 0)
+                                quatf physics:localRot0 = (0.70710677, 0, 0, -0.70710677)
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "refrigerator_0001"
+            {
+                matrix4d xformOp:transform = ( (2.220446049250313e-16, -1, 0, 0), (1, 2.220446049250313e-16, 0, 0), (0, 0, 1, 0), (-6.67, 0.54, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                over "Meshes"
+                {
+                    over "refrigerator_0001"
+                    {
+                        over "mesh_0000" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0001" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0002" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0003" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0004" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0005" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0006" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0007" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0008" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0009" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0010" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0011" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0012" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0013" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0014" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0015" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0016" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0017" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0018" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0019" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0020" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0021" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0022" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0023" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0024" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0025" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0026" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0027" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0028" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0029" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0030" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0031" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0032" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0033" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0034" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0035" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0036" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0037" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0038" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0039" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0040" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0041" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0042" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0043" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0044" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0045" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0046" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0047" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0048" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0049" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0050" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0051" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0052" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0053" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0054" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0055" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0056" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0057" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0058" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0059" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0060" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0061" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0062" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0063" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0064" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0065" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0066" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0067" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0068" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0069" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0070" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0071" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0072" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0073" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0074" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0075" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0076" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0077" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0078" (
+                            active = false
+                        )
+                        {
+                        }
+                    }
+
+                    def Xform "Stock" (
+                        references = @./SceneData/Supplied/Refrigerator/simready.usd@
+                    )
+                    {
+                        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                        matrix4d xformOp:transform:registration = ( (2.220446049250313e-16, -1, 0, 0), (1, 2.220446049250313e-16, 0, 0), (0, 0, 1, 0), (-6.67, 0.54, 0, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                        over "link_Drawer"
+                        {
+                            bool physics:rigidBodyEnabled = 0
+                        }
+
+                        over "link_LowerDoor"
+                        {
+                            bool physics:rigidBodyEnabled = 0
+                        }
+
+                        over "Body"
+                        {
+                            bool physics:rigidBodyEnabled = 0
+                        }
+
+                        over "link_UpperDoor"
+                        {
+                            bool physics:rigidBodyEnabled = 0
+                        }
+
+                        over "env_light" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "Joints"
+                        {
+                            over "DrawerSlide" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "LowerDoorHinge" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "UpperDoorHinge" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "CabinetMount" (
+                                active = false
+                            )
+                            {
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "well_plate_0000"
+            {
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (1.805, 1.055, 1.125675, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                over "Meshes"
+                {
+                    over "well_plate_0000"
+                    {
+                        over "mesh_0000" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0001" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0002" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0003" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0004" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0005" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0006" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0007" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0008" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0009" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0010" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0011" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0012" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0013" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0014" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0015" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0016" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0017" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0018" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0019" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0020" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0021" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0022" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0023" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0024" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0025" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0026" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0027" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0028" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0029" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0030" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0031" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0032" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0033" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0034" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0035" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0036" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0037" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0038" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0039" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0040" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0041" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0042" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0043" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0044" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0045" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0046" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0047" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0048" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0049" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0050" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0051" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0052" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0053" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0054" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0055" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0056" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0057" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0058" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0059" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0060" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0061" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0062" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0063" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0064" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0065" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0066" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0067" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0068" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0069" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0070" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0071" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0072" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0073" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0074" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0075" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0076" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0077" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0078" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0079" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0080" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0081" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0082" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0083" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0084" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0085" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0086" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0087" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0088" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0089" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0090" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0091" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0092" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0093" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0094" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0095" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0096" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0097" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0098" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0099" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0100" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0101" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0102" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0103" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0104" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0105" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0106" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0107" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0108" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0109" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0110" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0111" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0112" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0113" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0114" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0115" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0116" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0117" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0118" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0119" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0120" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0121" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0122" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0123" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0124" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0125" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0126" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0127" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0128" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0129" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0130" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0131" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0132" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0133" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0134" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0135" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0136" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0137" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0138" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0139" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0140" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0141" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0142" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0143" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0144" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0145" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0146" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0147" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0148" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0149" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0150" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0151" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0152" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0153" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0154" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0155" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0156" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0157" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0158" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0159" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0160" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0161" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "mesh_0162" (
+                            active = false
+                        )
+                        {
+                        }
+                    }
+
+                    def Xform "Stock" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                    )
+                    {
+                        float physics:mass = 0.095
+                        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                        matrix4d xformOp:transform:registration = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (1.805, 1.055, 1.125675, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                        def Xform "Stock" (
+                            references = @./SceneData/Supplied/WellPlate/simready.usd@
+                        )
+                        {
+                            matrix4d xformOp:transform:registration = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, -0.021675, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform:registration"]
+
+                            over "Body" (
+                                delete apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsArticulationRootAPI"]
+                            )
+                            {
+                            }
+
+                            over "link_Lid" (
+                                delete apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                            )
+                            {
+                            }
+
+                            over "Joints"
+                            {
+                                over "LidSlide" (
+                                    active = false
+                                )
+                                {
+                                }
+                            }
+
+                            over "env_light" (
+                                active = false
+                            )
+                            {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

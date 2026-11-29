@@ -1,0 +1,315 @@
+#usda 1.0
+(
+    defaultPrim = "galbot_one_golf"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "galbot_one_golf" (
+    prepend references = @./galbot_one_golf_official_7c06d4ddc9c9/usd/galbot_one_golf.usda@</galbot_one_golf>
+)
+{
+    over "leg_link1"
+    {
+        quatd xformOp:orient = (0.3544111998856134, -0.3544110902357846, -0.6118764098223114, -0.6118764087758911)
+        double3 xformOp:translate = (0.13400000103913595, -2.1848343687803536e-16, 0.1606659897159159)
+    }
+
+    over "leg_link2"
+    {
+        quatd xformOp:orient = (0.6147632367730171, 0.6147632809482207, -0.34937959728423396, 0.3493796904681907)
+        double3 xformOp:translate = (-0.089906928241337, 1.632025874718952e-8, 0.5510064585706215)
+    }
+
+    over "leg_link3"
+    {
+        quatd xformOp:orient = (0.0000025945133631380246, -0.0000025412655873196545, -0.7071068055676574, -0.7071067567961102)
+        double3 xformOp:translate = (0.10966979503007715, 2.5421175386779513e-9, 0.8860722606317035)
+    }
+
+    over "leg_link4"
+    {
+        quatd xformOp:orient = (0.7071066385240241, 0.0000024883372724261055, 0.0000026125258740470853, 0.7071069238398379)
+        double3 xformOp:translate = (0.10967139718603848, 2.2380525169476964e-8, 1.1100722224777442)
+    }
+
+    over "leg_link5"
+    {
+        quatd xformOp:orient = (0.49999812090450824, 0.5000017580011631, 0.5000019111572622, 0.49999820992358796)
+        double3 xformOp:translate = (0.10967139718603851, 2.2380525169476957e-8, 1.1100722224777442)
+    }
+
+    over "head_link1"
+    {
+        quatd xformOp:orient = (0.9999997615812042, -0.000008764988933018464, 0.0006904786089634231, -1.6424646099429293e-8)
+        double3 xformOp:translate = (0.10967408222626224, -3.3627952446395826e-8, 1.4871821321661685)
+    }
+
+    over "head_link2"
+    {
+        quatd xformOp:orient = (0.7071065360828022, -0.70710702628122, 0.0000025212776689195057, 0.0000025207248913109424)
+        double3 xformOp:translate = (0.10967408222626226, -3.362795244639583e-8, 1.4871821321661687)
+    }
+
+    over "left_arm_link1"
+    {
+        quatd xformOp:orient = (0.6919963350187861, -0.6919963693845252, -0.14539971520707443, -0.14539951821414443)
+        double3 xformOp:translate = (0.10967257594937917, 0.20842992563323337, 1.2820723423800517)
+    }
+
+    over "left_arm_link2"
+    {
+        quatd xformOp:orient = (0.1433423549857067, -0.7016471412769437, 0.6822090801361509, -0.14742804816191224)
+        double3 xformOp:translate = (0.10967257594937924, 0.20842992563323345, 1.282072342380052)
+    }
+
+    over "left_arm_link3"
+    {
+        quatd xformOp:orient = (0.5465189952815986, 0.0060475174018508925, -0.8373266610847018, 0.012824896350907316)
+        double3 xformOp:translate = (-0.21060316642821922, 0.1985993563182955, 1.141265715509526)
+    }
+
+    over "left_arm_link4"
+    {
+        quatd xformOp:orient = (0.5854798648355747, -0.5845922085049448, -0.40704665047706295, -0.3870120178532342)
+        double3 xformOp:translate = (-0.21060316642821936, 0.19859935631829556, 1.1412657155095256)
+    }
+
+    over "left_arm_link5"
+    {
+        quatd xformOp:orient = (0.005990895271770709, -0.8274635489069854, -0.00626232541659756, -0.5614525515878224)
+        double3 xformOp:translate = (0.12386806374281764, 0.20470029562910946, 1.008256648231)
+    }
+
+    over "left_arm_link6"
+    {
+        quatd xformOp:orient = (0.0670967134426158, -0.05488005533070813, -0.7039509511504931, -0.7049391952121926)
+        double3 xformOp:translate = (0.12386806374281746, 0.20470029562910935, 1.0082566482309998)
+    }
+
+    over "left_arm_link7"
+    {
+        quatd xformOp:orient = (0.08624814697940777, -0.010858456286299683, -0.9962140195793251, 0.0009890719392395902)
+        double3 xformOp:translate = (0.12386806374281734, 0.20470029562910935, 1.0082566482309998)
+    }
+
+    over "left_gripper_r_knuckle_link"
+    {
+        quatd xformOp:orient = (0.051144148939744075, 0.8025737227563795, -0.5902843946611483, -0.06945523011060348)
+        double3 xformOp:translate = (0.31042604955520253, 0.16206066531279492, 0.975713956949849)
+    }
+
+    over "left_gripper_l_inner_knuckle_link"
+    {
+        quatd xformOp:orient = (0.049537902148942714, -0.8152495485427165, -0.5726503495014723, 0.0706098227403277)
+        double3 xformOp:translate = (0.31624238912754415, 0.22644714783374573, 0.9746929237800729)
+    }
+
+    over "left_gripper_l_finger_link"
+    {
+        quatd xformOp:orient = (0.0009890802577864992, 0.9962139921788389, -0.010858627222583033, -0.08624844185366479)
+        double3 xformOp:translate = (0.3312800586685458, 0.2687787243331481, 0.972065222175612)
+    }
+
+    over "left_gripper_l_knuckle_link"
+    {
+        quatd xformOp:orient = (0.049537902148942714, -0.8152495485427165, -0.5726503495014723, 0.0706098227403277)
+        double3 xformOp:translate = (0.3120787816182784, 0.23904228119865556, 0.9754180394803772)
+    }
+
+    over "left_gripper_r_inner_knuckle_link"
+    {
+        quatd xformOp:orient = (0.051144148939744075, 0.8025737227563795, -0.5902843946611483, -0.06945523011060348)
+        double3 xformOp:translate = (0.31512637674706, 0.17445958398680556, 0.974892746161777)
+    }
+
+    over "left_gripper_r_finger_link"
+    {
+        quatd xformOp:orient = (0.000989046673130037, 0.9962139921680422, -0.010858721528270396, -0.08624843049042764)
+        double3 xformOp:translate = (0.3283329750753286, 0.1315027298723859, 0.9725929011162587)
+    }
+
+    over "right_arm_link1"
+    {
+        quatd xformOp:orient = (0.6919963808016703, 0.6919963638316003, -0.1453993732568436, 0.14539966869890097)
+        double3 xformOp:translate = (0.1096726011383038, -0.2084299395553703, 1.2820722602132912)
+    }
+
+    over "right_arm_link2"
+    {
+        quatd xformOp:orient = (0.14334270456049075, 0.7016469708467785, 0.682209198260586, 0.14742797278492478)
+        double3 xformOp:translate = (0.10967260113830372, -0.2084299395553703, 1.2820722602132908)
+    }
+
+    over "right_arm_link3"
+    {
+        quatd xformOp:orient = (0.5465189093655429, -0.0060473058300551325, -0.8373267214456878, -0.012824716414443847)
+        double3 xformOp:translate = (-0.21060324583132173, -0.1985994617730941, 1.141265542674035)
+    }
+
+    over "right_arm_link4"
+    {
+        quatd xformOp:orient = (0.5854802194391874, 0.5845919214565573, -0.4070458553816432, 0.3870127512496169)
+        double3 xformOp:translate = (-0.21060324583132167, -0.1985994617730941, 1.141265542674035)
+    }
+
+    over "right_arm_link5"
+    {
+        quatd xformOp:orient = (0.5614527038995032, 0.006261928324336814, 0.8274634447100361, -0.005991427726238363)
+        double3 xformOp:translate = (0.12386821786829197, -0.2047004172041943, 1.0082564114970347)
+    }
+
+    over "right_arm_link6"
+    {
+        quatd xformOp:orient = (0.0670966240499145, 0.05488045138216273, -0.7039505800595912, 0.7049395434581319)
+        double3 xformOp:translate = (0.12386821786829173, -0.20470041720419416, 1.0082564114970345)
+    }
+
+    over "right_arm_link7"
+    {
+        quatd xformOp:orient = (0.0862480322730152, 0.010858773505757618, -0.9962140264375197, -0.0009886840387368788)
+        double3 xformOp:translate = (0.12386821786829162, -0.20470041720419424, 1.0082564114970343)
+    }
+
+    over "right_gripper_r_knuckle_link"
+    {
+        quatd xformOp:orient = (0.049538202659763685, 0.8152496480108422, -0.5726502362713495, -0.07060938176903955)
+        double3 xformOp:translate = (0.312079072223937, -0.23904243599046487, 0.9754177616478431)
+    }
+
+    over "right_gripper_l_inner_knuckle_link"
+    {
+        quatd xformOp:orient = (0.05114386826891024, -0.8025736030455601, -0.5902845896223086, 0.06945516314416685)
+        double3 xformOp:translate = (0.31512656885838125, -0.17445966280920203, 0.9748924205969207)
+    }
+
+    over "right_gripper_l_finger_link"
+    {
+        quatd xformOp:orient = (0.000988748550895463, -0.9962140135676537, -0.01085884816970512, 0.08624817078731105)
+        double3 xformOp:translate = (0.3283331084681487, -0.1315027815551515, 0.9725925678492372)
+    }
+
+    over "right_gripper_l_knuckle_link"
+    {
+        quatd xformOp:orient = (0.05114386826891024, -0.8025736030455601, -0.5902845896223086, 0.06945516314416685)
+        double3 xformOp:translate = (0.31042623132246105, -0.1620607875809829, 0.9757136695937867)
+    }
+
+    over "right_gripper_r_inner_knuckle_link"
+    {
+        quatd xformOp:orient = (0.049538202659763685, 0.8152496480108422, -0.5726502362713495, -0.07060938176903955)
+        double3 xformOp:translate = (0.31624277639987386, -0.22644730478799827, 0.9746926010790299)
+    }
+
+    over "right_gripper_r_finger_link"
+    {
+        quatd xformOp:orient = (0.0009887233269977452, -0.9962140128962381, -0.010858763596554216, 0.08624818947961199)
+        double3 xformOp:translate = (0.33128051292036115, -0.26877887166962744, 0.9720649339934676)
+    }
+
+    over "joints"
+    {
+        over "right_arm_joint1"
+        {
+            float drive:angular:physics:targetPosition = -126.26729
+            float state:angular:physics:position = -126.26729
+        }
+
+        over "right_arm_joint2"
+        {
+            float drive:angular:physics:targetPosition = 91.6095
+            float state:angular:physics:position = 91.6095
+        }
+
+        over "right_arm_joint3"
+        {
+            float drive:angular:physics:targetPosition = 29.776999
+            float state:angular:physics:position = 29.776999
+        }
+
+        over "right_arm_joint4"
+        {
+            float drive:angular:physics:targetPosition = 134.5894
+            float state:angular:physics:position = 134.5894
+        }
+
+        over "right_arm_joint5"
+        {
+            float drive:angular:physics:targetPosition = -1.0945
+            float state:angular:physics:position = -1.0945
+        }
+
+        over "right_arm_joint6"
+        {
+            float drive:angular:physics:targetPosition = 11.788131
+            float state:angular:physics:position = 11.788131
+        }
+
+        over "right_arm_joint7"
+        {
+            float drive:angular:physics:targetPosition = -2.2426
+            float state:angular:physics:position = -2.2426
+        }
+
+        over "left_arm_joint1"
+        {
+            float drive:angular:physics:targetPosition = 126.26729
+            float state:angular:physics:position = 126.26729
+        }
+
+        over "left_arm_joint2"
+        {
+            float drive:angular:physics:targetPosition = -91.6095
+            float state:angular:physics:position = -91.6095
+        }
+
+        over "left_arm_joint3"
+        {
+            float drive:angular:physics:targetPosition = -29.776999
+            float state:angular:physics:position = -29.776999
+        }
+
+        over "left_arm_joint4"
+        {
+            float drive:angular:physics:targetPosition = -134.5894
+            float state:angular:physics:position = -134.5894
+        }
+
+        over "left_arm_joint5"
+        {
+            float drive:angular:physics:targetPosition = 1.0945
+            float state:angular:physics:position = 1.0945
+        }
+
+        over "left_arm_joint6"
+        {
+            float drive:angular:physics:targetPosition = -11.788131
+            float state:angular:physics:position = -11.788131
+        }
+
+        over "left_arm_joint7"
+        {
+            float drive:angular:physics:targetPosition = 2.2426
+            float state:angular:physics:position = 2.2426
+        }
+
+        over "leg_joint1"
+        {
+            float drive:angular:physics:targetPosition = 38.101692
+            float state:angular:physics:position = 38.101692
+        }
+
+        over "leg_joint2"
+        {
+            float drive:angular:physics:targetPosition = 97.32261
+            float state:angular:physics:position = 97.32261
+        }
+
+        over "leg_joint3"
+        {
+            float drive:angular:physics:targetPosition = 59.220917
+            float state:angular:physics:position = 59.220917
+        }
+    }
+}
+
